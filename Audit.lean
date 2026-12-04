@@ -1,0 +1,13 @@
+import ConstantViscosity
+
+#check ConstantViscosity.theorem1
+#check ConstantViscosity.theorem2
+#check ConstantViscosity.theorem1_physical
+#check ConstantViscosity.theorem2_physical
+#check ConstantViscosity.theorem2_annulus
+#check ConstantViscosity.theorem2_physical_annulus
+#check ConstantViscosity.theorem1_with_positive_trace
+#check ConstantViscosity.theorem1_physical_with_positive_trace
+#check ConstantViscosity.exists_published_v2_alternate_match
+
+run_cmd ConstantViscosity.checkPublishedAxioms

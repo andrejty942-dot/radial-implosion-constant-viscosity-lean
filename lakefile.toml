@@ -1,0 +1,30 @@
+name = "radial_implosion"
+version = "0.2.0"
+fixedToolchain = true
+allowNonModules = true
+defaultTargets = ["ConstantViscosity"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.35.0"
+
+[[require]]
+name = "fixed-point-theorems"
+git = "https://github.com/harfe/fixed-point-theorems-lean4.git"
+rev = "93a3eed3364281a9dbf9652bb52356a8db65057c"
+
+[[require]]
+name = "LeanCert"
+git = "https://github.com/alerad/leancert.git"
+rev = "44b323a0d6af00211d5013f6e021432db032087c"
+
+[[lean_lib]]
+name = "ConstantViscosity"
+
+[[lean_lib]]
+name = "RadialImplosion"
+
+[[lean_lib]]
+name = "RadialImplosionNumeric"
